@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: AmmoBuddy
+## Notes: Suggests confirmed ammunition refills at merchants and the character bank.
+## Author: AmmoBuddy contributors
+## Version: 1.0.0
+AmmoBuddy_Inventory.lua
+AmmoBuddy_Merchant.lua
+AmmoBuddy_Bank.lua
+AmmoBuddy_UI.lua
+AmmoBuddy.lua
